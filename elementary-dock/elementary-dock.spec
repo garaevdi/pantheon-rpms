@@ -15,6 +15,7 @@ BuildRequires:  vala
 
 BuildRequires:  pkgconfig(gtk4)
 BuildRequires:  pkgconfig(granite-7)
+BuildRequires:  pkgconfig(gnome-desktop-4)
 BuildRequires:  pkgconfig(libadwaita-1)
 BuildRequires:  pkgconfig(wayland-scanner)
 
