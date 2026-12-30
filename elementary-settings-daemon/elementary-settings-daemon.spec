@@ -3,7 +3,7 @@
 %global iface   io.elementary.SettingsDaemon.AccountsService
 
 Name:           elementary-settings-daemon
-Version:        8.5.0
+Version:        9.0.0
 Release:        %autorelease
 Summary:        Settings Daemon and Portal for Pantheon
 # GPL-3.0-or-later except settings-portal/* which is LGPL-2.0-or-later
@@ -26,7 +26,7 @@ BuildRequires:  pkgconfig(gdk-pixbuf-2.0)
 BuildRequires:  pkgconfig(gexiv2)
 BuildRequires:  pkgconfig(gio-2.0)
 BuildRequires:  pkgconfig(glib-2.0)
-BuildRequires:  pkgconfig(granite) >= 5.3.0
+BuildRequires:  pkgconfig(granite-7) >= 7.7.0
 BuildRequires:  pkgconfig(libgeoclue-2.0)
 BuildRequires:  pkgconfig(packagekit-glib2)
 BuildRequires:  pkgconfig(systemd)
