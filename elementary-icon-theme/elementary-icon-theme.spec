@@ -1,9 +1,9 @@
 %global srcname icons
 %global appname io.elementary.icons
 
-%global commit      9821a44e7d471393ac65a15ccf8414793323c0fb
+%global commit      809bc78199dfc7a7d73c1d6611d2294276592bf7
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global gitdate     20261110
+%global gitdate     20261211
 
 Name:           elementary-icon-theme
 Summary:        Named, vector icons for elementary OS
@@ -12,7 +12,7 @@ Release:        %autorelease
 License:        GPL-3.0-only
 
 URL:            https://github.com/elementary/%{srcname}
-Source0:        %{url}/archive/%{version}/%{srcname}-%{version}.tar.gz
+Source0:        %{url}/archive/%{commit}/%{srcname}-%{shortcommit}.tar.gz
 
 BuildRequires:  meson >= 0.61
 BuildRequires:  gettext
@@ -29,7 +29,7 @@ Requires:       hicolor-icon-theme
 
 
 %prep
-%autosetup -n %{srcname}-%{version} -p1
+%autosetup -n %{srcname}-%{commit} -p1
 
 
 %conf
