@@ -1,17 +1,13 @@
 %global glib_version 2.74.0
 
-%global commit      2d737fb8657285aae1a82d2038f012485e8a6451
-%global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global gitdate     20261119
-
 Name:           gala
 Summary:        Gala Window Manager for elementary OS and Pantheon
-Version:        8.6.2^%{gitdate}.git%{shortcommit}
+Version:        9.0.0
 Release:        %autorelease
 License:        GPL-3.0-or-later
 
 URL:            https://github.com/elementary/%{name}
-Source0:        %{url}/archive/%{commit}/%{name}-%{shortcommit}.tar.gz
+Source0:        %{url}/archive/%{version}/%{name}-%{version}.tar.gz
 
 BuildRequires:  desktop-file-utils
 BuildRequires:  gcc
@@ -33,25 +29,6 @@ BuildRequires:  pkgconfig(mutter-clutter-18)
 BuildRequires:  pkgconfig(mutter-cogl-18)
 BuildRequires:  pkgconfig(mutter-mtk-18)
 %endif
-%if 0%{?fedora} == 43
-BuildRequires:  pkgconfig(libmutter-17)
-BuildRequires:  pkgconfig(mutter-clutter-17)
-BuildRequires:  pkgconfig(mutter-cogl-17)
-BuildRequires:  pkgconfig(mutter-mtk-17)
-%endif
-%if 0%{?fedora} == 42
-BuildRequires:  pkgconfig(libmutter-16)
-BuildRequires:  pkgconfig(mutter-clutter-16)
-BuildRequires:  pkgconfig(mutter-cogl-16)
-BuildRequires:  pkgconfig(mutter-mtk-16)
-%endif
-%if 0%{?fedora} == 41
-BuildRequires:  pkgconfig(libmutter-15)
-BuildRequires:  pkgconfig(mutter-clutter-15)
-BuildRequires:  pkgconfig(mutter-cogl-15)
-BuildRequires:  pkgconfig(mutter-cogl-pango-15)
-BuildRequires:  pkgconfig(mutter-mtk-15)
-%endif
 
 BuildRequires:  pkgconfig(atk-bridge-2.0)
 BuildRequires:  pkgconfig(appstream-glib)
@@ -62,12 +39,9 @@ BuildRequires:  pkgconfig(glib-2.0) >= %{glib_version}
 BuildRequires:  pkgconfig(gmodule-2.0)
 BuildRequires:  pkgconfig(gnome-desktop-4)
 BuildRequires:  pkgconfig(gobject-2.0) >= %{glib_version}
-BuildRequires:  pkgconfig(granite)
 BuildRequires:  pkgconfig(granite-7)
-BuildRequires:  pkgconfig(gtk+-3.0)
 BuildRequires:  pkgconfig(gtk4)
 BuildRequires:  pkgconfig(ibus-1.0)
-BuildRequires:  pkgconfig(libhandy-1)
 BuildRequires:  pkgconfig(libsystemd)
 BuildRequires:  pkgconfig(sqlite3)
 BuildRequires:  pkgconfig(xext)
