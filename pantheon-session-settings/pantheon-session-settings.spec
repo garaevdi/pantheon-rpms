@@ -2,13 +2,12 @@
 
 Name:           pantheon-session-settings
 Summary:        Desktop files for pantheon session
-Version:        8.1.0
-Release:        %autorelease -b4
+Version:        9.1.0
+Release:        %autorelease
 License:        GPL-3.0
 
 URL:            https://github.com/elementary/%{srcname}
 Source0:        %{url}/archive/%{version}/%{srcname}-%{version}.tar.gz
-Patch0:         remove-autostarts.patch
 
 BuildArch:      noarch
 
@@ -16,13 +15,13 @@ BuildRequires:  desktop-file-utils
 BuildRequires:  gettext
 BuildRequires:  meson
 BuildRequires:  systemd-rpm-macros
+BuildRequires:  pkgconfig(gnome-settings-daemon)
 BuildRequires:  pkgconfig(systemd)
 
 Requires:       gnome-settings-daemon
 Requires:       gnome-session
 Requires:       gnome-desktop3
 Requires:       gala
-Requires:       gala-wayland
 Requires:       elementary-settings-daemon
 Requires:       elementary-dock
 
@@ -38,7 +37,7 @@ Recommends:     orca
 
 
 %build
-%meson -Dfallback-session="gnome" -Dx11=false
+%meson -Dfallback-session="gnome"
 %meson_build
 
 
@@ -53,7 +52,6 @@ Recommends:     orca
 %{_datadir}/wayland-sessions/pantheon-wayland.desktop
 %{_datadir}/gnome-session/sessions/pantheon-wayland.session
 
-%{_userunitdir}/gnome-session@pantheon.target.d/session.conf
 %{_userunitdir}/gnome-session@pantheon-wayland.target.d/session.conf
 
 
