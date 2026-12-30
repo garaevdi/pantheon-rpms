@@ -1,9 +1,13 @@
 %global srcname icons
 %global appname io.elementary.icons
 
+%global commit      9821a44e7d471393ac65a15ccf8414793323c0fb
+%global shortcommit %(c=%{commit}; echo ${c:0:7})
+%global gitdate     20261110
+
 Name:           elementary-icon-theme
 Summary:        Named, vector icons for elementary OS
-Version:        9.0.0
+Version:        9.0.0^%{gitdate}.git%{shortcommit}
 Release:        %autorelease
 License:        GPL-3.0-only
 
