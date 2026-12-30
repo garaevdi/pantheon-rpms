@@ -4,7 +4,7 @@
 Name:           elementary-initial-setup
 Summary:        Initial setup app to create new users
 Version:        8.0.1
-Release:        %autorelease
+Release:        %autorelease -b2
 License:        GPL-3.0-or-later
 
 URL:            https://github.com/elementary/initial-setup
