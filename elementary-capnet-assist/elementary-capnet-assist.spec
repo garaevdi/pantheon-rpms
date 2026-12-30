@@ -3,7 +3,7 @@
 
 Name:           elementary-capnet-assist
 Summary:        Captive Portal Assistant for elementary
-Version:        8.0.2
+Version:        9.0.0
 Release:        %autorelease
 License:        GPL-3.0-or-later
 
