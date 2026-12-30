@@ -1,20 +1,14 @@
 %global appname io.elementary.wingpanel
 %global glib_version 2.32.0
 
-%global commit      7a3cb891acdb1559bb82b38a1724712d639f2d11
-%global shortcommit %(c=%{commit}; echo ${c:0:7})
-%global gitdate     20261029
-
 Name:           wingpanel
 Summary:        Stylish top panel
-Version:        8.0.4^%{gitdate}.git%{shortcommit}
+Version:        9.0.0
 Release:        %autorelease
 License:        GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later
 
 URL:            https://github.com/elementary/%{name}
-Source0:        %{url}/archive/%{commit}/%{name}-%{shortcommit}.tar.gz
-
-Patch0:         0002-mutter51-wingpanel.patch
+Source0:        %{url}/archive/%{version}/%{name}-%{version}.tar.gz
 
 BuildRequires:  desktop-file-utils
 BuildRequires:  gettext
@@ -34,25 +28,6 @@ BuildRequires:  pkgconfig(libmutter-18)
 BuildRequires:  pkgconfig(mutter-clutter-18)
 BuildRequires:  pkgconfig(mutter-cogl-18)
 BuildRequires:  pkgconfig(mutter-mtk-18)
-%endif
-%if 0%{?fedora} == 43
-BuildRequires:  pkgconfig(libmutter-17)
-BuildRequires:  pkgconfig(mutter-clutter-17)
-BuildRequires:  pkgconfig(mutter-cogl-17)
-BuildRequires:  pkgconfig(mutter-mtk-17)
-%endif
-%if 0%{?fedora} == 42
-BuildRequires:  pkgconfig(libmutter-16)
-BuildRequires:  pkgconfig(mutter-clutter-16)
-BuildRequires:  pkgconfig(mutter-cogl-16)
-BuildRequires:  pkgconfig(mutter-mtk-16)
-%endif
-%if 0%{?fedora} == 41
-BuildRequires:  pkgconfig(libmutter-15)
-BuildRequires:  pkgconfig(mutter-clutter-15)
-BuildRequires:  pkgconfig(mutter-cogl-15)
-BuildRequires:  pkgconfig(mutter-cogl-pango-15)
-BuildRequires:  pkgconfig(mutter-mtk-15)
 %endif
 
 BuildRequires:  pkgconfig(gala) >= 8.3.0
@@ -79,7 +54,7 @@ Requires:       %{name}%{?_isa} = %{version}-%{release}
 
 
 %prep
-%autosetup -n %{name}-%{commit} -p1
+%autosetup -p1
 
 
 %build
