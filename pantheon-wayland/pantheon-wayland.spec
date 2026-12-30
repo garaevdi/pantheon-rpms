@@ -1,6 +1,6 @@
 Name:           pantheon-wayland
 Summary:        Wayland integration library to the Pantheon Desktop
-Version:        1.1.0
+Version:        9.0.0
 Release:        %autorelease
 License:        LGPL-3.0
 
