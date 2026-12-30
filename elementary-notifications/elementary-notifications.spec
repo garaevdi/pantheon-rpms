@@ -2,7 +2,7 @@
 %global appname io.elementary.notifications
 
 Name:           elementary-notifications
-Version:        8.1.2
+Version:        9.0.0
 Release:        %autorelease
 Summary:        GTK Notifications Server
 License:        GPL-3.0-or-later
@@ -18,9 +18,8 @@ BuildRequires:  vala
 
 BuildRequires:  pkgconfig(gio-2.0)
 BuildRequires:  pkgconfig(granite-7) >= 7.7.0
-BuildRequires:  pkgconfig(gtk4)
+BuildRequires:  pkgconfig(gtk4) >= 4.20
 BuildRequires:  pkgconfig(gtk4-wayland)
-BuildRequires:  pkgconfig(gtk4-x11)
 BuildRequires:  pkgconfig(libadwaita-1)
 BuildRequires:  pkgconfig(libcanberra)
 BuildRequires:  pkgconfig(wayland-client)
