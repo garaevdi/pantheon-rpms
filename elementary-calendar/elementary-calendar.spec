@@ -9,7 +9,7 @@ calendars in one place, like Google Calendar, Outlook and CalDAV.}
 
 Name:           elementary-calendar
 Summary:        Desktop calendar app designed for elementary
-Version:        8.0.2
+Version:        9.0.0
 Release:        %autorelease
 License:        GPL-3.0-or-later AND GPL-2.0-or-later AND LGPL-2.1-or-later AND LGPL-2.0-or-later
 
@@ -25,23 +25,22 @@ BuildRequires:  vala
 
 BuildRequires:  pkgconfig(champlain-0.12)
 BuildRequires:  pkgconfig(champlain-gtk-0.12)
-BuildRequires:  pkgconfig(clutter-1.0)
-BuildRequires:  pkgconfig(clutter-gtk-1.0)
 BuildRequires:  pkgconfig(folks)
 BuildRequires:  pkgconfig(gee-0.8)
 BuildRequires:  pkgconfig(geocode-glib-2.0)
 BuildRequires:  pkgconfig(glib-2.0)
 BuildRequires:  pkgconfig(gmodule-2.0)
-BuildRequires:  pkgconfig(granite) >= 6.2.0
-BuildRequires:  pkgconfig(gtk+-3.0) >= 3.22
+BuildRequires:  pkgconfig(granite-7) >= 7.7.0
+BuildRequires:  pkgconfig(gtk4) >= 4.20
 BuildRequires:  pkgconfig(libecal-2.0)
-BuildRequires:  pkgconfig(libedataserver-1.2) >= 3.8.0
-BuildRequires:  pkgconfig(libedataserverui-1.2) >= 3.46
+BuildRequires:  pkgconfig(libedataserver-1.2) >= 3.45.1
+BuildRequires:  pkgconfig(libedataserverui4-1.0) >= 3.46.4
 BuildRequires:  pkgconfig(libgeoclue-2.0)
-BuildRequires:  pkgconfig(libhandy-1) >= 0.90.0
+BuildRequires:  pkgconfig(libadwaita-1)
 BuildRequires:  pkgconfig(libical-glib)
 BuildRequires:  pkgconfig(libportal)
-BuildRequires:  pkgconfig(libportal-gtk3)
+BuildRequires:  pkgconfig(libportal-gtk4)
+BuildRequires:  pkgconfig(shumate-1.0)
 
 Requires:       hicolor-icon-theme
 
