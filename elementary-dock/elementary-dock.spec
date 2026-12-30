@@ -1,11 +1,9 @@
 %global srcname dock
 %global appname io.elementary.dock
-# https://github.com/elementary/dock/issues/418
-%global build_type_safety_c 1
 
 Name:           elementary-dock
 Summary:        A quick app launcher and window switcher for Pantheon and elementary OS
-Version:        8.3.3
+Version:        9.1.0
 Release:        %autorelease
 License:        GPL-3.0
 
