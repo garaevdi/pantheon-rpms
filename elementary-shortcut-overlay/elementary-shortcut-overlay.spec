@@ -4,7 +4,7 @@
 Name:           elementary-shortcut-overlay
 Summary:        Native, OS-wide shortcut overlay
 Version:        8.1.0
-Release:        %autorelease
+Release:        %autorelease -b2
 License:        #GPLv3
 
 URL:            https://github.com/elementary/shortcut-overlay
