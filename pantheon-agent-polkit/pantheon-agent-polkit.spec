@@ -3,7 +3,7 @@
 Name:           pantheon-agent-polkit
 Summary:        Pantheon Polkit Agent
 Version:        8.1.0
-Release:        %autorelease
+Release:        %autorelease -b2
 License:        LGPL-2.0-or-later
 
 URL:            https://github.com/elementary/%{name}
