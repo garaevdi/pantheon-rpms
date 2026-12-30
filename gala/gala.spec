@@ -55,23 +55,16 @@ Requires:       elementary-notifications
 # For some reason gala can't run without this
 Requires:       elementary-icon-theme
 
+Requires:       gnome-session
+Requires:       xorg-x11-server-Xwayland
+
+Obsoletes:      %{name}-wayland <= %{version}
+
 Provides:       firstboot(windowmanager) = gala
 
 %description
 %{summary}
 
-%package        wayland
-Summary:        Gala window manager Wayland support
-BuildArch:      noarch
-
-Requires:       %{name} = %{version}-%{release}
-Requires:       gnome-session
-Requires:       xorg-x11-server-Xwayland
-
-%description    wayland
-Gala is Pantheon's Window Manager, part of the elementary project
-
-This package contains the support files for running gala on Wayland
 
 %package        devel
 Summary:        Gala window manager development files
@@ -85,7 +78,7 @@ This package contains the development headers
 
 
 %prep
-%autosetup -n %{name}-%{commit} -p1
+%autosetup -p1
 
 
 %conf
@@ -113,14 +106,14 @@ appstream-util validate-relax --nonet \
     %{buildroot}/%{_datadir}/metainfo/%{name}.metainfo.xml
 
 
-%post wayland
-%systemd_user_post io.elementary.gala@wayland.service
+%post
+%systemd_user_post io.elementary.gala.service
 
-%preun wayland
-%systemd_user_preun io.elementary.gala@wayland.service
+%preun
+%systemd_user_preun io.elementary.gala.service
 
-%postun wayland
-%systemd_user_postun io.elementary.gala@wayland.service
+%postun
+%systemd_user_postun io.elementary.gala.service
 
 
 %files -f %{name}.lang
@@ -142,10 +135,7 @@ appstream-util validate-relax --nonet \
 
 %{_sysconfdir}/xdg/io.elementary.desktop.wm.shell
 
-%{_userunitdir}/io.elementary.gala.target
-
-%files wayland
-%{_userunitdir}/io.elementary.gala@wayland.service
+%{_userunitdir}/io.elementary.gala.service
 
 %files devel
 %{_includedir}/gala/
