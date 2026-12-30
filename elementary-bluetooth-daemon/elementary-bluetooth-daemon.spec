@@ -3,7 +3,7 @@
 
 Name:           elementary-bluetooth-daemon
 Summary:        Send and receive files via Bluetooth
-Version:        1.1.0
+Version:        8.0.0
 Release:        %autorelease
 License:        GPL-3.0
 
@@ -15,8 +15,9 @@ BuildRequires:  vala
 
 BuildRequires:  pkgconfig(gio-2.0)
 BuildRequires:  pkgconfig(glib-2.0)
-BuildRequires:  pkgconfig(granite) >= 6.0
-BuildRequires:  pkgconfig(gtk+-3.0)
+BuildRequires:  pkgconfig(granite-7) >= 7.7.0
+BuildRequires:  pkgconfig(gtk4)
+BuildRequires:  pkgconfig(systemd)
 
 %description
 %{summary}
@@ -48,7 +49,7 @@ BuildRequires:  pkgconfig(gtk+-3.0)
 %{_datadir}/icons/hicolor/*
 %{_datadir}/metainfo/%{appname}.metainfo.xml
 
-%{_sysconfdir}/xdg/autostart/%{appname}.desktop
+%{_userunitdir}/%{appname}.service
 
 
 %changelog
